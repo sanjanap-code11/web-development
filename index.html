@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do-List</title>
+    <link rel="styleSheet" href="todo.css">
+</head>
+<body>
+      <div class="container">
+        <div class="heading"> 
+            <div class="head1">
+            <i class="fa-solid fa-book"></i>
+
+            <h1> My To-Do List </h1>
+           <h3> 🤍</h3>
+           </div>
+           <div class="head2">
+           
+                <p>Plan</p>
+                <p>.Organize</p>
+                <p>.Get Things Done! 💜</p>
+            
+           </div>
+        </div>
+        <div class="main_body">
+            <input type="text" placeholder="Enter Your Task" class="input_box">
+            <button class="btn"> Add Task</button>
+             </div>
+            <ul class="list"></ul>
+       
+    </div>
+    <script>
+        let input_box= document.querySelector(".input_box");
+       let btn=document.querySelector(".btn");
+       let list=document.querySelector(".list");
+       btn.addEventListener("click", ()=>{
+        let li= document.createElement("li");
+        li.innerText=input_box.value;
+        list.append(li);
+         input_box.value="";
+         // create a checkbox
+         let checkbox=document.createElement("input");
+         checkbox.type="checkbox";
+         // create a task text
+         let span=document.createElement("span");
+         span.innerText=input_box.value;
+         span.className="task-text";
+          checkbox.addEventListener("change", ()=>{
+            span.classList.toggle("completed");
+         });
+         // create a remove button
+         let remove=document.createElement("button");
+         remove.innerText="remove";
+         remove.className="remove";
+         remove.addEventListener("click",()=>{
+            li.remove();
+         });
+         // add elements
+         li.append(checkbox, span, remove);
+       });
+    </script>
+</body>
+</html>

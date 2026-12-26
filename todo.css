@@ -1,0 +1,97 @@
+     *{
+              margin: 0;
+              padding: 0;
+        }
+body{
+  
+    text-align: center;
+    color: antiquewhite;
+}
+.container{
+    border: 10px solid rgb(198, 177, 218);
+    width: 360px;
+    height: auto;
+}
+.heading{
+    background-color: rgb(137, 109, 163);
+    box-sizing: border-box;
+    border-radius: 5px ;
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+}
+.head1{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.head2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    gap: 10px;
+}
+
+.main_body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+    gap: 10px;
+}
+.input_box{
+    border: 1px solid wheat;
+    border-radius: 10px;
+    color: blueviolet;
+    font-size: 15px;
+    padding: 10px;
+    background-color: rgb(238, 232, 243);
+    
+}
+button{
+    font-size: 15px;
+    border: 2px solid blueviolet;
+    padding: 10px;
+    border-radius: 25px;
+    background-color: rgb(119, 101, 136);
+}
+.list{
+   list-style: none;
+   padding: 0;
+   margin-top: 10px;
+   color: rgb(114, 106, 122);
+}
+.list li{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+    margin-left: 5px;
+    margin-right: 5px;
+    border: 1px solid rgb(209, 199, 218);
+    background-color: rgb(203, 193, 212);
+    color: rgb(80, 13, 143);
+}
+.task-text{
+    flex: 1;
+    margin-left: 10px;
+}
+.task-text.completed{
+    text-decoration: line-through;
+    color: rgb(95, 36, 36);
+}
+.remove{
+    background-color: crimson;
+    color: aliceblue;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 20px;
+}
